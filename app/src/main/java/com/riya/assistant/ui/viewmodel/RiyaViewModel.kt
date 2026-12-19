@@ -19,17 +19,17 @@ import com.riya.assistant.service.ReminderScheduler
 import com.riya.assistant.ai.WakeVariantGenerator
 import com.riya.assistant.core.AppForeground
 import com.riya.assistant.ai.WakeMatchResult
-import com.riya.assistant.core.model.ActionKind
-import com.riya.assistant.core.model.AiEngineMode
-import com.riya.assistant.core.model.AssistantState
-import com.riya.assistant.core.model.ChatMessageEntity
-import com.riya.assistant.core.model.FeatureCategory
-import com.riya.assistant.core.model.FeatureItem
-import com.riya.assistant.core.model.FeatureStatus
-import com.riya.assistant.core.model.NoteReminderEntity
-import com.riya.assistant.core.model.PendingActionProposal
-import com.riya.assistant.core.model.RiyaSettings
-import com.riya.assistant.core.model.SavedContactEntity
+import com.riya.assistant.core.ActionKind
+import com.riya.assistant.core.AiEngineMode
+import com.riya.assistant.core.AssistantState
+import com.riya.assistant.core.ChatMessageEntity
+import com.riya.assistant.core.FeatureCategory
+import com.riya.assistant.core.FeatureItem
+import com.riya.assistant.core.FeatureStatus
+import com.riya.assistant.core.NoteReminderEntity
+import com.riya.assistant.core.PendingActionProposal
+import com.riya.assistant.core.RiyaSettings
+import com.riya.assistant.core.SavedContactEntity
 import com.riya.assistant.core.security.KeystoreCryptoManager
 import com.riya.assistant.core.storage.RiyaDatabase
 import com.riya.assistant.core.storage.SettingsDataStore
@@ -1708,7 +1708,7 @@ class RiyaViewModel(app: Application) : AndroidViewModel(app) {
                         // Agent mode: turn a free-form request into real phone actions, run in order
                         if (!planned && !(NexaAccessibilityService.instance != null && com.riya.assistant.ai.ScreenAgent.looksLikeScreenTask(intent.text)) &&
                             router.looksActionable(intent.text) && offline.isOnline() &&
-                            curSettings.engineMode != com.riya.assistant.core.model.AiEngineMode.QWEN_OFFLINE
+                            curSettings.engineMode != com.riya.assistant.core.AiEngineMode.QWEN_OFFLINE
                         ) {
                             val agentKey = cachedApiKey.ifBlank { settingsStore.getDecryptedApiKey().also { cachedApiKey = it } }
                             if (agentKey.isNotBlank()) {
@@ -1738,7 +1738,7 @@ class RiyaViewModel(app: Application) : AndroidViewModel(app) {
                         }
                         // v16 screen agent: multi-step tasks inside apps that the fixed command list cannot do
                         if (!planned && com.riya.assistant.ai.ScreenAgent.looksLikeScreenTask(intent.text) && offline.isOnline() &&
-                            curSettings.engineMode != com.riya.assistant.core.model.AiEngineMode.QWEN_OFFLINE
+                            curSettings.engineMode != com.riya.assistant.core.AiEngineMode.QWEN_OFFLINE
                         ) {
                             val screenKey = cachedApiKey.ifBlank { settingsStore.getDecryptedApiKey().also { cachedApiKey = it } }
                             if (screenKey.isNotBlank()) {
@@ -1774,7 +1774,7 @@ class RiyaViewModel(app: Application) : AndroidViewModel(app) {
                         }
                         val cached = router.instantLocalAnswer(intent.text, curSettings) ?: router.cachedReply(intent.text)
                         val key = if (!offline.isOnline()) "" else cachedApiKey.ifBlank { settingsStore.getDecryptedApiKey().also { cachedApiKey = it } }
-                        val canStream = key.isNotBlank() && curSettings.engineMode != com.riya.assistant.core.model.AiEngineMode.QWEN_OFFLINE
+                        val canStream = key.isNotBlank() && curSettings.engineMode != com.riya.assistant.core.AiEngineMode.QWEN_OFFLINE
                         val recent = messages.value.takeLast(12).map { it.sender to it.text }
                         var streamedText = ""
                         var startedSpeaking = false
@@ -2612,7 +2612,7 @@ class RiyaViewModel(app: Application) : AndroidViewModel(app) {
         val app = getApplication<Application>()
         val key = cachedApiKey.ifBlank { settingsStore.getDecryptedApiKey().also { cachedApiKey = it } }
         suspend fun draft(task: String): String? =
-            if (key.isBlank() || !offline.isOnline() || s.engineMode == com.riya.assistant.core.model.AiEngineMode.QWEN_OFFLINE) null
+            if (key.isBlank() || !offline.isOnline() || s.engineMode == com.riya.assistant.core.AiEngineMode.QWEN_OFFLINE) null
             else kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.IO) { w.draft(task, s.ownerName, key, s.geminiModel) }
         fun phoneOf(name: String): String? =
             if (name.none { it.isLetter() }) name
@@ -2724,7 +2724,7 @@ class RiyaViewModel(app: Application) : AndroidViewModel(app) {
     private suspend fun showOnScreen(question: String, s: RiyaSettings) {
         val a11y = NexaAccessibilityService.instance
         val key = cachedApiKey.ifBlank { settingsStore.getDecryptedApiKey().also { cachedApiKey = it } }
-        if (a11y == null || key.isBlank() || !offline.isOnline() || s.engineMode == com.riya.assistant.core.model.AiEngineMode.QWEN_OFFLINE) {
+        if (a11y == null || key.isBlank() || !offline.isOnline() || s.engineMode == com.riya.assistant.core.AiEngineMode.QWEN_OFFLINE) {
             respond("To point things out I need Accessibility turned on, internet and a Gemini key.", "Guide", s)
             return
         }

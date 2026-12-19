@@ -1,9 +1,9 @@
 package com.riya.assistant.ai
 
 import com.riya.assistant.core.AppName
-import com.riya.assistant.core.model.AiEngineMode
-import com.riya.assistant.core.model.RiyaSettings
-import com.riya.assistant.core.model.SavedContactEntity
+import com.riya.assistant.core.AiEngineMode
+import com.riya.assistant.core.RiyaSettings
+import com.riya.assistant.core.SavedContactEntity
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import org.json.JSONArray

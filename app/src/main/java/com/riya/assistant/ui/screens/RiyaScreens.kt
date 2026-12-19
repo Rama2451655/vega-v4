@@ -131,16 +131,16 @@ import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
-import com.riya.assistant.core.model.AiEngineMode
-import com.riya.assistant.core.model.AssistantState
-import com.riya.assistant.core.model.ChatMessageEntity
-import com.riya.assistant.core.model.FeatureCategory
-import com.riya.assistant.core.model.FeatureItem
-import com.riya.assistant.core.model.FeatureStatus
-import com.riya.assistant.core.model.NoteReminderEntity
-import com.riya.assistant.core.model.PendingActionProposal
-import com.riya.assistant.core.model.RiyaSettings
-import com.riya.assistant.core.model.SavedContactEntity
+import com.riya.assistant.core.AiEngineMode
+import com.riya.assistant.core.AssistantState
+import com.riya.assistant.core.ChatMessageEntity
+import com.riya.assistant.core.FeatureCategory
+import com.riya.assistant.core.FeatureItem
+import com.riya.assistant.core.FeatureStatus
+import com.riya.assistant.core.NoteReminderEntity
+import com.riya.assistant.core.PendingActionProposal
+import com.riya.assistant.core.RiyaSettings
+import com.riya.assistant.core.SavedContactEntity
 import com.riya.assistant.ui.components.AudioVisualizerBars
 import com.riya.assistant.ui.components.FuturisticBackdrop
 import com.riya.assistant.ui.components.GlassCard
@@ -2072,7 +2072,7 @@ private fun SettingsScreen(
                     fontWeight = FontWeight.SemiBold
                 )
                 Spacer(Modifier.height(8.dp))
-                com.riya.assistant.core.model.VEGA_VOICE_PRESETS.forEach { preset ->
+                com.riya.assistant.core.VEGA_VOICE_PRESETS.forEach { preset ->
                     val selected = draft.selectedVoicePreset == preset.title
                     Row(
                         modifier = Modifier

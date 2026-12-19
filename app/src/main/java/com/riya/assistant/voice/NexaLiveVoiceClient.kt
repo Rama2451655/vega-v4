@@ -9,8 +9,8 @@ import android.media.MediaRecorder
 import android.media.audiofx.AcousticEchoCanceler
 import android.media.audiofx.NoiseSuppressor
 import android.util.Base64
-import com.riya.assistant.core.model.AssistantState
-import com.riya.assistant.core.model.RiyaSettings
+import com.riya.assistant.core.AssistantState
+import com.riya.assistant.core.RiyaSettings
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineExceptionHandler
 import kotlinx.coroutines.CoroutineScope

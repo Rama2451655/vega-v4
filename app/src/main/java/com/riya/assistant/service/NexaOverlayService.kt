@@ -40,7 +40,7 @@ import androidx.savedstate.SavedStateRegistryController
 import androidx.savedstate.SavedStateRegistryOwner
 import androidx.savedstate.setViewTreeSavedStateRegistryOwner
 import com.riya.assistant.MainActivity
-import com.riya.assistant.core.model.AssistantState
+import com.riya.assistant.core.AssistantState
 import com.riya.assistant.ui.components.GeminiEdgeGlow
 import com.riya.assistant.ui.components.GeminiStylePill
 import com.riya.assistant.ui.components.NexaMini3DCircleBubble

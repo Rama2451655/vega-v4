@@ -63,7 +63,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.riya.assistant.core.model.AssistantState
+import com.riya.assistant.core.AssistantState
 import com.riya.assistant.service.CallActions
 import com.riya.assistant.service.CallHub
 import com.riya.assistant.service.CallPhase

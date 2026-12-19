@@ -19,9 +19,6 @@ import androidx.room.OnConflictStrategy
 import androidx.room.Query
 import androidx.room.Room
 import androidx.room.RoomDatabase
-import com.riya.assistant.core.model.ChatMessageEntity
-import com.riya.assistant.core.model.NoteReminderEntity
-import com.riya.assistant.core.model.SavedContactEntity
 import kotlinx.coroutines.flow.Flow
 import androidx.datastore.preferences.core.Preferences
 import androidx.datastore.preferences.core.booleanPreferencesKey
@@ -30,8 +27,6 @@ import androidx.datastore.preferences.core.floatPreferencesKey
 import androidx.datastore.preferences.core.intPreferencesKey
 import androidx.datastore.preferences.core.stringPreferencesKey
 import androidx.datastore.preferences.preferencesDataStore
-import com.riya.assistant.core.model.AiEngineMode
-import com.riya.assistant.core.model.RiyaSettings
 import com.riya.assistant.core.security.KeystoreCryptoManager
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.map

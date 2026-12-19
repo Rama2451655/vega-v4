@@ -23,8 +23,8 @@ import com.k2fsa.sherpa.onnx.OnlineModelConfig
 import com.k2fsa.sherpa.onnx.OnlineStream
 import com.k2fsa.sherpa.onnx.OnlineTransducerModelConfig
 import com.riya.assistant.MainActivity
-import com.riya.assistant.core.model.AssistantState
-import com.riya.assistant.core.model.RiyaSettings
+import com.riya.assistant.core.AssistantState
+import com.riya.assistant.core.RiyaSettings
 import com.riya.assistant.service.WakeBridge
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers

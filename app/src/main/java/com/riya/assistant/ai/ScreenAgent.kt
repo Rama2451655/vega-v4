@@ -1,6 +1,6 @@
 package com.riya.assistant.ai
 
-import com.riya.assistant.core.model.RiyaSettings
+import com.riya.assistant.core.RiyaSettings
 import com.riya.assistant.service.NexaAccessibilityService
 import com.riya.assistant.service.PaymentGuard
 import kotlinx.coroutines.Dispatchers
