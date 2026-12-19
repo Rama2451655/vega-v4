@@ -66,7 +66,7 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import com.riya.assistant.R
-import com.riya.assistant.core.model.AssistantState
+import com.riya.assistant.core.AssistantState
 import com.riya.assistant.ui.theme.NeonBlue
 import com.riya.assistant.ui.theme.NeonCyan
 import com.riya.assistant.ui.theme.NeonPurple

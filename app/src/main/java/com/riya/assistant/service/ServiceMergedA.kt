@@ -788,7 +788,7 @@ class ReminderReceiver : BroadcastReceiver() {
             runCatching {
                 NexaOverlayService.showPopup(
                     context = app,
-                    state = com.riya.assistant.core.model.AssistantState.SPEAKING,
+                    state = com.riya.assistant.core.AssistantState.SPEAKING,
                     headline = line,
                     subText = "${AppName.current} reminder"
                 )

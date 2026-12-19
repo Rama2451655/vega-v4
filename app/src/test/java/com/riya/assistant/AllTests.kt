@@ -12,7 +12,7 @@ import com.riya.assistant.ai.SmartIntent
 import com.riya.assistant.ai.SmartTools
 import com.riya.assistant.ai.WakeFuzzy
 import com.riya.assistant.ai.WakeMatchResult
-import com.riya.assistant.core.model.RiyaSettings
+import com.riya.assistant.core.RiyaSettings
 import com.riya.assistant.service.PaymentGuard
 import com.riya.assistant.voice.MediaExtras
 import java.time.LocalDate
@@ -208,7 +208,7 @@ class CommandParserTest {
 
     @Test
     fun defaultLanguageIsTeluguAndTeluguGreetingMatches() {
-        assertEquals("te-IN", com.riya.assistant.core.model.RiyaSettings().languageTag)
+        assertEquals("te-IN", com.riya.assistant.core.RiyaSettings().languageTag)
         assertEquals("Yes", com.riya.assistant.ai.NexaLanguage.greeting("te-IN"))
     }
 

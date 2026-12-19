@@ -19,7 +19,7 @@ import android.telecom.InCallService
 import android.telephony.TelephonyManager
 import androidx.core.content.ContextCompat
 import com.riya.assistant.core.AppName
-import com.riya.assistant.core.model.AssistantState
+import com.riya.assistant.core.AssistantState
 import com.riya.assistant.core.security.KeystoreCryptoManager
 import com.riya.assistant.core.storage.SettingsDataStore
 import kotlinx.coroutines.CoroutineScope

@@ -29,7 +29,7 @@ import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import com.riya.assistant.core.AppName
-import com.riya.assistant.core.model.AssistantState
+import com.riya.assistant.core.AssistantState
 import android.graphics.Bitmap
 import android.graphics.LinearGradient
 import android.graphics.Paint
